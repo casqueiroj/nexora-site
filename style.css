@@ -1,0 +1,6 @@
+body{margin:0;padding:20px;background:#050505;color:white;font-family:Arial,sans-serif;text-align:center}
+h1{letter-spacing:6px}
+.subtitle{opacity:.7}
+button{padding:12px 24px;margin:5px;border:none;border-radius:10px;background:#1db954;font-weight:bold;cursor:pointer}
+canvas{display:block;margin:30px auto;border-radius:14px}
+footer{opacity:.4;margin-top:30px}

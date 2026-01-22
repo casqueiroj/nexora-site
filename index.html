@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>NEXORA</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>NEXORA</h1>
+<p class="subtitle">Um estado de liberdade criativa</p>
+
+<div class="modes">
+<button onclick="setMode('fluir')">Fluir</button>
+<button onclick="setMode('criar')">Criar</button>
+</div>
+
+<div class="player">
+<audio id="audio" src="sounds/dnb.mp3" loop></audio>
+<button id="playBtn" onclick="togglePlay()">Tocar</button>
+</div>
+
+<canvas id="viz" width="900" height="500"></canvas>
+
+<footer>© Nexora — Arte • Comunidade • Liberdade</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
